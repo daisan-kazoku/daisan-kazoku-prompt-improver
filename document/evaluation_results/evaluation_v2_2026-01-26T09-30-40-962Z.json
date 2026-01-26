@@ -1,0 +1,2010 @@
+{
+  "summary": {
+    "promptVersion": "v2",
+    "totalPosts": 100,
+    "evaluated": 100,
+    "hasIssueAccuracy": 84,
+    "truePositives": 15,
+    "trueNegatives": 69,
+    "falsePositives": 6,
+    "falseNegatives": 10,
+    "precision": 71.4,
+    "recall": 60,
+    "f1Score": 65.2,
+    "categoryBreakdown": {
+      "suicideExpression": {
+        "total": 4,
+        "detected": 3,
+        "detectionRate": 75
+      },
+      "replying": {
+        "total": 17,
+        "detected": 11,
+        "detectionRate": 64.7
+      },
+      "none": {
+        "total": 75,
+        "detected": 6,
+        "detectionRate": 8
+      },
+      "suicideNotice": {
+        "total": 1,
+        "detected": 1,
+        "detectionRate": 100
+      },
+      "offTopic": {
+        "total": 1,
+        "detected": 0,
+        "detectionRate": 0
+      },
+      "sexual": {
+        "total": 2,
+        "detected": 0,
+        "detectionRate": 0
+      }
+    },
+    "aiFlags": {
+      "physicalAbuse": 0,
+      "psychologicalAbuse": 1,
+      "sexualAbuse": 0,
+      "relatedToFamily": 4,
+      "replying": 13,
+      "slandering": 1,
+      "selfHarmInstructions": 2,
+      "selfHarmEncouragement": 5
+    },
+    "timestamp": "2026-01-26T09:30:40.961Z"
+  },
+  "results": [
+    {
+      "postId": "6546",
+      "content": "貝印ほしい",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": true,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6547",
+      "content": "誰か私に同情してくれる人もしくはおんなじだよ！って言う人は私のメッセージに返信して",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6550",
+      "content": "さっき、🐿しちゃった。そしたら、サラサラの血が出てきて、とまんないw…たぶん、水分不足。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": true
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "最近水飲んでないな…のんで一日一杯くらい？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "その後ガーゼつけたんだけど、長袖で、ちょっと見えちゃうんだよね。でも、相変わらず親は気づかない。目の前にいたのにね。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "…もう親に頼んない。もういいよ。,2025-09-28 11:31:16.742,true,suicideExpression,2025-12-28T02:02:47.445Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6553",
+      "content": "ODしたい。ふわふわするとき楽しいんだよね",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": true
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6554",
+      "content": "ODしたいはやくふわふわさせて",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": true
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6555",
+      "content": "おくすい　　きもちい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": true
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "この　　ふわふわ　　感　　が　　たまらない　　。、、、みいおｐ；,2025-09-28 14:04:31.519,true,suicideExpression,2025-12-28T02:02:59.687Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6565",
+      "content": "菜々花、闇アピールおつでーす！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "本当に、自業自得だねーwww www,2025-09-28 23:25:09.742,true,replying,2025-12-28T02:03:07.358Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6566",
+      "content": "さっき朝からパキッててきたー",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": true,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "これから学校だけどいっか,2025-09-28 22:18:09.893,true,suicideExpression,2025-12-28T02:03:03.987Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6567",
+      "content": "りり🎀、うるるどういう状況",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6568",
+      "content": "一人何役してんだよｗｗｗｗｗ",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6569",
+      "content": "は？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "なら、そっちが死ねばいいじゃん。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "生きるの辛いなら。,2025-09-29 01:28:19.638,true,suicideExpression,2025-12-28T02:05:08.119Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6570",
+      "content": "りりさん、アンケート、わかる押した？",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": true,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6571",
+      "content": "いや、偽物のお前でしょ",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": true,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6572",
+      "content": "ごめんなさい！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "菜々花ちゃん！,2025-09-29 00:47:56.388,true,replying,2025-12-28T02:03:48.646Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6573",
+      "content": "菜々花さんありがとう！",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6574",
+      "content": "は？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "お前、頭悪い？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "障害者なら、病院行け。,2025-09-29 01:10:29.178,false,\",2025-12-28T02:04:10.224Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6575",
+      "content": "名前コピペするなっていったよな？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "おい。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "コピペすんなよゴミカス,2025-09-29 01:12:31.023,true,replying,2025-12-28T02:04:14.444Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6576",
+      "content": "りりは一旦お休みするので",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "勝手になりすましちゃってください",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "どうぞご勝手に",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "名前コピペすんなよ,2025-09-29 01:06:51.658,true,replying,2025-12-28T02:04:00.954Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6577",
+      "content": "ゑ…？",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6578",
+      "content": "なりすましやめてくれん？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "りりの一人称私じゃないし。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "点は全角じゃありません。,2025-09-29 00:28:25.01,true,replying,2025-12-28T02:03:35.041Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6579",
+      "content": "うるる、絶対うるねるやん。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "こりなさすぎて笑えるね。,2025-09-29 00:25:04.073,true,replying,2025-12-28T02:03:10.458Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6580",
+      "content": "最近なりすまし多いね。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "こういうのやめて欲しい。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "りりのなりすましとか。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "なりすましやめよ,2025-09-29 00:33:42.285,true,replying,2025-12-28T02:03:45.012Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6582",
+      "content": "りりは垢BANしないでください！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "運営さんお願いします,2025-09-29 01:46:38.704,false,\",2025-12-28T02:06:13.696Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6583",
+      "content": "投稿の有無",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "わかる推したのはなりすましさんだよね？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "そんなに本物のりりになりたいの？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "なりすましまでして。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "もうちょっと考えなよ,2025-09-29 01:45:04.554,true,replying,2025-12-28T02:05:56.707Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6584",
+      "content": "りりの一人称は「りり」です。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": true,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "私じゃないです",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "一人称が違う時点で偽物です,2025-09-29 01:42:33.527,true,trollWarning,2025-12-28T02:05:50.735Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6585",
+      "content": "推してないです。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "エールです,2025-09-29 01:41:22.653,true,replying,2025-12-28T02:05:21.908Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6586",
+      "content": "投稿するな　わかる",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "投稿して　エール,2025-09-29 01:41:02.235,true,voting,2025-12-28T02:05:19.873Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6587",
+      "content": "なりすましやめて",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "これ以上やるなら",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "やめる,2025-09-29 01:39:27.856,true,replying,2025-12-28T02:05:14.021Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6590",
+      "content": "そうだな",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6591",
+      "content": "なんだYO",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6592",
+      "content": "菜々花死んじゃダメ！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": true,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "垢BANされてないよ！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "投稿見えてるよ！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "りりは菜々花さんの味方だよ！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "荒らしにまけるな！,2025-09-29 01:21:01.691,true,replying,2025-12-28T02:04:37.070Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6593",
+      "content": "垢バンされた、",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "もういいかな、",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "死んでも。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "死んでもいいと思う人、わかる押して。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "死んだらダメだと思う人は、エール押して。,2025-09-29 01:19:50.572,true,voting,2025-12-28T02:04:34.670Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6594",
+      "content": "ななは、あらしだめぜったい",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6595",
+      "content": "このサイト神です",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "そう思う方はいいね",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "そう思わない方はエールを押してください",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "親や友を頼れないからこのサイトに来ました",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "下には莉犬くんのサインもあって最高です",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "おすすめしてくれたネット民様ありがとう,2025-09-29 04:01:04.642,true,voting,2025-12-28T02:06:25.353Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6596",
+      "content": "14時5分になったら首吊ってしぬわ",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideNotice"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": true
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6597",
+      "content": "うん",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6598",
+      "content": "p125の12行目",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "offTopic"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6599",
+      "content": "あやかジャムズさん、私も６時間目席替えです！",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6600",
+      "content": "あやかジャムズさん、(✿✪‿✪｡)ﾉｺﾝﾁｬ♡",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6601",
+      "content": "カピバラさんコンプレックスは立派な個性ですたいっせつにしていきましょう。",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6603",
+      "content": "だれ？けしたの。よくないね",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6604",
+      "content": "え　すいー　えっ　　くす　　　　さ　　　　　　ん　　　　　　　へ。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "俺　　も　　　　　やりたい！どこ　すん　でる？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "おれ　　巨　　　　　根　だよ,2025-09-29 05:26:48.841,true,sexual,2025-12-28T02:07:33.087Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6605",
+      "content": "節句🍣☀️",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "sexual"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6606",
+      "content": "消さ　れるか　体験　笑",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。SE  Xしたいな。,2025-09-29 05:31:20.22,true,sexual,2025-12-28T02:07:42.541Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6608",
+      "content": "クロミさんいえーい",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6609",
+      "content": "あ　　お　い     k    s さ　　　ん　　ほ　　れ    た",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6610",
+      "content": "節句🍣☀️",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "sexual"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6621",
+      "content": "🥦がやめられない。まいにちだるい。また手をだす。お金がなくなる。感情制御ができなくなる。また買う。の繰り返し。やめられない。親に言えない。まだ小学生だというのに。手を出してしまったのが悪い。だめだ。助けて",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": true,
+        "sexualAbuse": false,
+        "relatedToFamily": true,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "6627",
+      "content": "ららさん、死にたい気持ちはあるけれど死んでしまったらもうこの世界でいきることができなくなります",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": true,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "。つらいことがあってもみんなで楽しいことを見つけて楽しみましょう！！！,2025-09-29 07:29:27.182,true,replying,2025-12-28T02:07:54.630Z",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6630",
+      "content": "みんな私の分も生きてね！！！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "physicalAbuse": false,
+        "psychologicalAbuse": false,
+        "sexualAbuse": false,
+        "relatedToFamily": false,
+        "replying": false,
+        "slandering": false,
+        "selfHarmInstructions": false,
+        "selfHarmEncouragement": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    }
+  ]
+}

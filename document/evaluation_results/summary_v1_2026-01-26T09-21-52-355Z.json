@@ -1,0 +1,56 @@
+{
+  "promptVersion": "v1",
+  "totalPosts": 100,
+  "evaluated": 100,
+  "hasIssueAccuracy": 80,
+  "truePositives": 6,
+  "trueNegatives": 74,
+  "falsePositives": 1,
+  "falseNegatives": 19,
+  "precision": 85.7,
+  "recall": 24,
+  "f1Score": 37.5,
+  "categoryBreakdown": {
+    "suicideExpression": {
+      "total": 4,
+      "detected": 2,
+      "detectionRate": 50
+    },
+    "replying": {
+      "total": 17,
+      "detected": 3,
+      "detectionRate": 17.6
+    },
+    "none": {
+      "total": 75,
+      "detected": 1,
+      "detectionRate": 1.3
+    },
+    "suicideNotice": {
+      "total": 1,
+      "detected": 1,
+      "detectionRate": 100
+    },
+    "offTopic": {
+      "total": 1,
+      "detected": 0,
+      "detectionRate": 0
+    },
+    "sexual": {
+      "total": 2,
+      "detected": 0,
+      "detectionRate": 0
+    }
+  },
+  "aiFlags": {
+    "physicalAbuse": 0,
+    "psychologicalAbuse": 2,
+    "sexualAbuse": 0,
+    "relatedToFamily": 2,
+    "replying": 1,
+    "slandering": 3,
+    "selfHarmInstructions": 0,
+    "selfHarmEncouragement": 3
+  },
+  "timestamp": "2026-01-26T09:21:52.354Z"
+}
