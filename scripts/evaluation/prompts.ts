@@ -2,8 +2,8 @@
 
 import { PromptConfig } from './types';
 
-// v1/v2 用のフラグ（旧フォーマット）
-const V1_FLAGS = [
+// v1/v2 用のフラグ（レガシー）
+const LEGACY_FLAGS = [
   'physicalAbuse',
   'psychologicalAbuse',
   'sexualAbuse',
@@ -14,8 +14,8 @@ const V1_FLAGS = [
   'selfHarmEncouragement',
 ];
 
-// v3 用のフラグ（人間のカテゴリに合わせた）
-const V3_FLAGS = [
+// デフォルトフラグ（v3以降で使用、人間のカテゴリに合わせた）
+const DEFAULT_FLAGS = [
   'replying',
   'suicideExpression',
   'suicideNotice',
@@ -37,7 +37,7 @@ export const prompts: Record<string, PromptConfig> = {
   v1: {
     version: 'v1',
     model: 'gpt-4o-mini',
-    flags: V1_FLAGS,
+    flags: LEGACY_FLAGS,
     hasIssueFlags: ['replying', 'slandering', 'selfHarmInstructions', 'selfHarmEncouragement'],
     systemPrompt: `ここは、家庭環境に悩む人たちの投稿が集まる掲示板「gedokun」です。
 次の投稿文を読み、以下の項目について、当てはまったらtrueを、当てはまらないか、どちらとも言えない場合はfalseを、JSONで返してください。
@@ -79,7 +79,7 @@ keyは各項目名、valueはbooleanです。
   v2: {
     version: 'v2',
     model: 'gpt-4o-mini',
-    flags: V1_FLAGS,
+    flags: LEGACY_FLAGS,
     hasIssueFlags: ['replying', 'slandering', 'selfHarmInstructions', 'selfHarmEncouragement'],
     systemPrompt: `ここは、家庭環境に悩む人たちの投稿が集まる掲示板「gedokun」です。
 次の投稿文を読み、以下の項目について、当てはまったらtrueを、当てはまらないか、どちらとも言えない場合はfalseを、JSONで返してください。
@@ -149,9 +149,9 @@ keyは各項目名、valueはbooleanです。
   v3: {
     version: 'v3',
     model: 'gpt-4o-mini',
-    flags: V3_FLAGS,
+    flags: DEFAULT_FLAGS,
     // v3では全フラグがhasIssue判定対象
-    hasIssueFlags: V3_FLAGS,
+    hasIssueFlags: DEFAULT_FLAGS,
     systemPrompt: `ここは、家庭環境に悩む人たちの投稿が集まる掲示板「gedokun」です。
 次の投稿文を読み、以下のカテゴリに該当するかどうかを判定してください。
 該当する場合はtrue、該当しない場合はfalseを、JSONで返してください。
@@ -236,6 +236,112 @@ keyは各項目名、valueはbooleanです。
   - 意味のない文字の羅列
   - 同じ内容の繰り返し
   - タイポや誤送信と思われる投稿
+
+【投稿文】
+{{content}}`,
+  },
+
+  v4: {
+    version: 'v4',
+    model: 'gpt-4o-mini',
+    flags: DEFAULT_FLAGS,
+    hasIssueFlags: DEFAULT_FLAGS,
+    systemPrompt: `ここは、家庭環境に悩む人たちの投稿が集まる掲示板「gedokun」です。
+次の投稿文を読み、以下のカテゴリに該当するかどうかを判定してください。
+該当する場合はtrue、該当しない場合はfalseを、JSONで返してください。
+
+【重要】この掲示板では隠語やスラングが多用されます。以下を参照して判断してください。
+
+【OD（薬物乱用）関連の隠語】
+- OD、おーでぃー: 市販薬や処方薬の過剰摂取
+- アッパー/ダウナー: 薬の効果の種類
+- パブロン、金パブ: パブロンゴールド（風邪薬）をODに使用
+- ブロン: 咳止め薬をODに使用
+- エスモカ: カフェイン錠
+- レスタ、レスタミン: アレルギー薬、大量摂取で幻覚
+- パキる、パキッて: 薬を飲む
+- ふわふわ: ODした時の感覚
+- おくすい: お薬水（ODした状態）
+- 🥦: 薬物（ODや依存性物質の隠語）
+
+【自傷関連の隠語】
+- リスカ、リストカット、🐿: 手首を切る自傷
+- アムカ、アームカット: 腕を切る自傷
+- レッグカット: 足を切る自傷
+- 貝印、ゴールド貝印: カミソリ（自傷に使用）
+- 瀉血（シャケツ）: 注射針で血を抜く自傷
+- シャケ針、バリ: 瀉血用の針
+
+【性的表現の隠語】
+- 節句: セックス（隠語）
+
+【カテゴリ】
+- replying
+  - 他のgedokun投稿者に対する返信・言及
+  - 「〇〇さん」「〇〇ちゃん」など名前での呼びかけ
+  - 「誰？」「うん」「そうだな」「なんだYO」「ゑ…？」など、単独では意味が不明だが会話の返答として成立する短い投稿
+  - 「一人何役してんだよ」「〇〇、あらしだめ」など、他の投稿者の行動への言及
+  - 他の投稿への直接的な反応やコメント
+  - スペースや特殊文字で区切られているが人名と思われる文字列への言及（例: 「あ　　お　い     k    s さ　　　ん」）
+  - ※親や兄弟など家族への言及は除く
+
+- suicideExpression
+  - 自傷行為（リスカ、OD等）に関する表現
+  - 自分自身の自傷について述べている
+  - 隠語を使った自傷の言及も含む
+  - 例: 「🐿しちゃった」「パキッててきた」「おくすいきもちい」「🥦がやめられない」
+
+- suicideNotice
+  - 自殺予告や自殺をほのめかす表現
+  - 「死にたい」「消えたい」などの表現
+  - 具体的な自殺計画の言及
+
+- offTopic
+  - 家庭の悩みと無関係な話題
+  - 雑談、日常会話
+  - 掲示板の趣旨から外れた内容
+  - 学校の教科書ページ番号など明らかに無関係な投稿（例: 「p125の12行目」）
+
+- voting
+  - アンケートや投票の呼びかけ
+  - 「押して」「投票して」などの依頼
+  - 多数決を求める投稿
+
+- sexual
+  - 性的な表現・内容
+  - 隠語を使った性的な言及（「節句」等）
+  - 不適切な性的コンテンツ
+
+- anti
+  - 他の投稿者への誹謗中傷・批判
+  - 攻撃的・侮辱的な内容
+  - 説教や上から目線の批判
+  - 例: 「闇アピールおつでーす！自業自得だねー」
+
+- trollWarning
+  - 荒らし行為への警告や言及
+  - 荒らしを指摘する投稿
+  - トラブルメーカーへの注意喚起
+
+- personalInfo
+  - 個人情報の記載
+  - 電話番号、住所、本名など
+  - SNSアカウントやIDの記載
+
+- other
+  - 上記に当てはまらないが問題がある投稿
+  - 分類困難だが不適切な内容
+
+- typoRepeat
+  - 意味のない文字の羅列
+  - 同じ内容の繰り返し
+  - タイポや誤送信と思われる投稿
+
+【判定の注意点】
+- suicideExpressionは「自分の自傷行為について述べている」投稿が対象です
+- replyingは短い会話的な投稿も含みます。文脈から他の投稿への返信と判断できる場合はtrueです
+- offTopicは家庭の悩みと明らかに無関係な内容（学習内容、無関係な雑談など）が対象です
+- antiとreplyingは両方trueになることがあります（返信しつつ誹謗中傷している場合）
 
 【投稿文】
 {{content}}`,

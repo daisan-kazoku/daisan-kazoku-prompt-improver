@@ -3,17 +3,23 @@
  * 評価スクリプト実行
  *
  * 使い方:
- *   # デフォルト（100件）で評価
+ *   # デフォルト（先頭100件）で評価
  *   pnpm tsx scripts/evaluation/run.ts
+ *
+ *   # ランダムに100件を選択（推奨）
+ *   pnpm tsx scripts/evaluation/run.ts --random
+ *
+ *   # 範囲を指定して評価
+ *   pnpm tsx scripts/evaluation/run.ts --range 100-200
+ *
+ *   # オフセットを指定して評価
+ *   pnpm tsx scripts/evaluation/run.ts --offset 100 --limit 100
+ *
+ *   # プロンプトバージョンを指定
+ *   pnpm tsx scripts/evaluation/run.ts --version v4 --random
  *
  *   # 全件評価
  *   pnpm tsx scripts/evaluation/run.ts --all
- *
- *   # 件数を指定して評価
- *   pnpm tsx scripts/evaluation/run.ts --limit 50
- *
- *   # 別のプロンプトバージョンで評価
- *   pnpm tsx scripts/evaluation/run.ts --version v2
  *
  *   # 中断した評価を再開
  *   pnpm tsx scripts/evaluation/run.ts --resume
@@ -36,11 +42,15 @@ async function main() {
     all: boolean;
     resume: boolean;
     help: boolean;
+    random: boolean;
+    offset?: number;
+    range?: string;
   } = {
     version: DEFAULT_PROMPT_VERSION,
     all: false,
     resume: false,
     help: false,
+    random: false,
   };
 
   for (let i = 0; i < args.length; i++) {
@@ -53,6 +63,12 @@ async function main() {
       options.all = true;
     } else if (arg === '--resume' || arg === '-r') {
       options.resume = true;
+    } else if (arg === '--random') {
+      options.random = true;
+    } else if (arg === '--offset') {
+      options.offset = parseInt(args[++i], 10);
+    } else if (arg === '--range') {
+      options.range = args[++i];
     } else if (arg === '--help' || arg === '-h') {
       options.help = true;
     }
@@ -70,7 +86,26 @@ async function main() {
   --limit, -l <number>     評価する投稿数を指定 (デフォルト: ${config.defaultLimit})
   --all, -a                全件評価（rate limit注意）
   --resume, -r             中断した評価を再開
+  --random                 ランダムに投稿を選択（偏りを防ぐ）
+  --offset <number>        開始位置を指定（例: --offset 100 で100件目から）
+  --range <start-end>      範囲を指定（例: --range 100-200）
   --help, -h               ヘルプを表示
+
+データ選択の例:
+  # デフォルト（最初の100件）
+  pnpm tsx scripts/evaluation/run.ts
+
+  # ランダムに100件を選択
+  pnpm tsx scripts/evaluation/run.ts --random
+
+  # 100件目から200件目まで評価
+  pnpm tsx scripts/evaluation/run.ts --offset 100 --limit 100
+
+  # 500件目から600件目まで評価
+  pnpm tsx scripts/evaluation/run.ts --range 500-600
+
+  # ランダムに50件を選択
+  pnpm tsx scripts/evaluation/run.ts --random --limit 50
 
 利用可能なプロンプトバージョン:
 ${Object.keys(prompts)
@@ -105,10 +140,19 @@ ${Object.keys(prompts)
   // 件数制限を決定（--all なら無制限、--limit 指定があればその値、なければデフォルト）
   const limit = options.all ? undefined : (options.limit ?? config.defaultLimit);
 
+  // --range と --offset の排他チェック
+  if (options.range && options.offset !== undefined) {
+    console.error('エラー: --range と --offset は同時に使用できません');
+    process.exit(1);
+  }
+
   try {
     await runEvaluation(apiKey, options.version, {
       limit,
       resume: options.resume,
+      random: options.random,
+      offset: options.offset,
+      range: options.range,
     });
   } catch (error) {
     console.error('評価中にエラーが発生しました:', error);

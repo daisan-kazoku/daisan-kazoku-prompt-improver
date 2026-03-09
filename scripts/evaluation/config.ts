@@ -11,11 +11,11 @@ export const config = {
   defaultLimit: 100,
 
   // 評価対象のCSVファイルパス
-  inputCsvPath: 'document/gedokun_posts_with_judgment.csv',
+  inputCsvPath: 'scripts/evaluation/data/gedokun_posts_with_judgment.csv',
 
   // 結果を保存するディレクトリ
-  outputDir: 'document/evaluation_results',
+  outputDir: 'docs/evaluation/results',
 
   // 途中経過を保存するファイル（中断・再開対応）
-  checkpointFile: 'document/evaluation_results/checkpoint.json',
+  checkpointFile: 'docs/evaluation/results/checkpoint.json',
 };

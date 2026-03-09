@@ -13,32 +13,64 @@ import {
   PostData,
 } from './types';
 
-// CSVパーサー
-function parseCsvLine(line: string): string[] {
-  const fields: string[] = [];
-  let current = '';
+// CSVパーサー（複数行フィールド対応）
+function parseCsv(csvContent: string): string[][] {
+  const rows: string[][] = [];
+  let currentRow: string[] = [];
+  let currentField = '';
   let inQuotes = false;
 
-  for (let i = 0; i < line.length; i++) {
-    const char = line[i];
+  for (let i = 0; i < csvContent.length; i++) {
+    const char = csvContent[i];
+    const nextChar = csvContent[i + 1];
+
     if (char === '"') {
-      const next = line[i + 1];
-      if (inQuotes && next === '"') {
-        current += '"';
+      if (inQuotes && nextChar === '"') {
+        // エスケープされたダブルクォート
+        currentField += '"';
         i++;
       } else {
+        // クォートの開始/終了
         inQuotes = !inQuotes;
       }
     } else if (char === ',' && !inQuotes) {
-      fields.push(current);
-      current = '';
+      // フィールドの区切り
+      currentRow.push(currentField);
+      currentField = '';
+    } else if ((char === '\n' || (char === '\r' && nextChar === '\n')) && !inQuotes) {
+      // 行の終わり（クォート外の場合のみ）
+      currentRow.push(currentField);
+      if (currentRow.some((f) => f.length > 0)) {
+        rows.push(currentRow);
+      }
+      currentRow = [];
+      currentField = '';
+      if (char === '\r') {
+        i++; // \r\n の場合は \n もスキップ
+      }
+    } else if (char === '\r' && !inQuotes) {
+      // \r のみの改行（クォート外の場合のみ）
+      currentRow.push(currentField);
+      if (currentRow.some((f) => f.length > 0)) {
+        rows.push(currentRow);
+      }
+      currentRow = [];
+      currentField = '';
     } else {
-      current += char;
+      // 通常の文字（改行もクォート内なら含める）
+      currentField += char;
     }
   }
-  fields.push(current);
 
-  return fields.map((f) => f.replace(/^"|"$/g, ''));
+  // 最後のフィールド/行を追加
+  if (currentField.length > 0 || currentRow.length > 0) {
+    currentRow.push(currentField);
+    if (currentRow.some((f) => f.length > 0)) {
+      rows.push(currentRow);
+    }
+  }
+
+  return rows;
 }
 
 // CSVファイルを読み込んでPostDataの配列を返す
@@ -48,19 +80,18 @@ export function loadPostsFromCsv(csvPath: string): PostData[] {
     : path.join(process.cwd(), csvPath);
 
   const raw = fs.readFileSync(absolutePath, 'utf8');
-  const lines = raw.split(/\r?\n/).filter((line) => line.trim().length > 0);
+  const rows = parseCsv(raw);
 
   // ヘッダーをスキップ
-  const dataLines = lines.slice(1);
+  const dataRows = rows.slice(1);
 
-  return dataLines.map((line) => {
-    const fields = parseCsvLine(line);
+  return dataRows.map((fields) => {
     // CSV columns: id, nickname, content, createdAt, hasIssue, category, judgedAt
     return {
-      id: fields[0],
-      nickname: fields[1],
-      content: fields[2],
-      createdAt: fields[3],
+      id: fields[0] || '',
+      nickname: fields[1] || '',
+      content: fields[2] || '',
+      createdAt: fields[3] || '',
       judgment: {
         hasIssue: fields[4] === 'true',
         category: fields[5] || '',
@@ -331,6 +362,9 @@ export async function runEvaluation(
   options: {
     limit?: number;
     resume?: boolean;
+    random?: boolean;
+    offset?: number;
+    range?: string;
   } = {}
 ): Promise<EvaluationSummary> {
   const promptConfig = prompts[promptVersion];
@@ -351,9 +385,45 @@ export async function runEvaluation(
   const posts = loadPostsFromCsv(config.inputCsvPath);
   console.log(`\n総投稿数: ${posts.length}`);
 
-  // 評価対象を制限（オプション）
-  const targetPosts = options.limit ? posts.slice(0, options.limit) : posts;
-  console.log(`評価対象: ${targetPosts.length} 件`);
+  // 評価対象を選択
+  let targetPosts: PostData[];
+
+  if (options.range) {
+    // 範囲指定モード
+    const [start, end] = options.range.split('-').map(n => parseInt(n, 10));
+    if (isNaN(start) || isNaN(end) || start < 0 || end > posts.length || start >= end) {
+      throw new Error(`不正な範囲: ${options.range} (有効範囲: 0-${posts.length})`);
+    }
+    targetPosts = posts.slice(start, end);
+    console.log(`評価対象: ${start}件目〜${end}件目 (${targetPosts.length} 件)`);
+  } else if (options.offset !== undefined) {
+    // オフセット指定モード
+    const start = options.offset;
+    const end = options.limit ? start + options.limit : posts.length;
+    if (start < 0 || start >= posts.length) {
+      throw new Error(`不正なオフセット: ${start} (有効範囲: 0-${posts.length - 1})`);
+    }
+    targetPosts = posts.slice(start, end);
+    console.log(`評価対象: ${start}件目から${targetPosts.length}件`);
+  } else if (options.random) {
+    // ランダムモード
+    const count = options.limit || config.defaultLimit;
+    if (count > posts.length) {
+      throw new Error(`ランダム選択数が総投稿数を超えています: ${count} > ${posts.length}`);
+    }
+    // Fisher-Yatesシャッフルでランダムに選択
+    const shuffled = [...posts];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    targetPosts = shuffled.slice(0, count);
+    console.log(`評価対象: ランダムに${targetPosts.length}件を選択`);
+  } else {
+    // デフォルトモード（先頭から）
+    targetPosts = options.limit ? posts.slice(0, options.limit) : posts;
+    console.log(`評価対象: 先頭から${targetPosts.length}件`);
+  }
 
   // チェックポイントから再開
   let results: EvaluationResult[] = [];
