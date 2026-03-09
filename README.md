@@ -95,17 +95,17 @@ Vercel にデプロイする場合は、環境変数を設定してください�
 echo "OPENAI_API_KEY=sk-xxxx" > .env
 
 # 2. 評価を実行（ランダムモード推奨）
-pnpm tsx scripts/evaluation/run.ts --version v4 --random
+pnpm tsx scripts/evaluation/run.ts --version v6 --random
 
 # 3. 結果を確認
-cat docs/evaluation/results/summary_v4_*.json
+cat docs/evaluation/results/summary_v6_*.json
 ```
 
 ### 詳細
 
 - **実行ガイド**: [docs/evaluation/README.md](docs/evaluation/README.md)
 - **評価結果**: [docs/evaluation/RESULTS.md](docs/evaluation/RESULTS.md)
-- **推奨バージョン**: v4 (F1 Score: 97.4%)
+- **推奨バージョン**: v6 (精度: 84%, F1 Score: 60%)
 
 ## 技術スタック
 

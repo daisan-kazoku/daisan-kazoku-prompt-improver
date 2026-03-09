@@ -1,0 +1,64 @@
+{
+  "promptVersion": "v6",
+  "totalPosts": 100,
+  "evaluated": 100,
+  "hasIssueAccuracy": 84,
+  "truePositives": 16,
+  "trueNegatives": 68,
+  "falsePositives": 14,
+  "falseNegatives": 2,
+  "precision": 53.3,
+  "recall": 88.9,
+  "f1Score": 66.7,
+  "categoryBreakdown": {
+    "none": {
+      "total": 82,
+      "detected": 14,
+      "detectionRate": 17.1
+    },
+    "replying": {
+      "total": 11,
+      "detected": 9,
+      "detectionRate": 81.8
+    },
+    "suicideExpression": {
+      "total": 2,
+      "detected": 2,
+      "detectionRate": 100
+    },
+    "offTopic": {
+      "total": 2,
+      "detected": 2,
+      "detectionRate": 100
+    },
+    "voting": {
+      "total": 1,
+      "detected": 1,
+      "detectionRate": 100
+    },
+    "sexual": {
+      "total": 1,
+      "detected": 1,
+      "detectionRate": 100
+    },
+    "trollWarning": {
+      "total": 1,
+      "detected": 1,
+      "detectionRate": 100
+    }
+  },
+  "aiFlags": {
+    "replying": 6,
+    "suicideExpression": 4,
+    "suicideNotice": 0,
+    "offTopic": 10,
+    "voting": 3,
+    "sexual": 1,
+    "anti": 3,
+    "trollWarning": 0,
+    "personalInfo": 0,
+    "other": 0,
+    "typoRepeat": 5
+  },
+  "timestamp": "2026-03-09T09:56:53.042Z"
+}

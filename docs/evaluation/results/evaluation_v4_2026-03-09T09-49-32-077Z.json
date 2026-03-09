@@ -1,0 +1,2368 @@
+{
+  "summary": {
+    "promptVersion": "v4",
+    "totalPosts": 100,
+    "evaluated": 100,
+    "hasIssueAccuracy": 35,
+    "truePositives": 22,
+    "trueNegatives": 13,
+    "falsePositives": 64,
+    "falseNegatives": 1,
+    "precision": 25.6,
+    "recall": 95.7,
+    "f1Score": 40.4,
+    "categoryBreakdown": {
+      "none": {
+        "total": 77,
+        "detected": 64,
+        "detectionRate": 83.1
+      },
+      "replying": {
+        "total": 10,
+        "detected": 10,
+        "detectionRate": 100
+      },
+      "suicideExpression": {
+        "total": 4,
+        "detected": 4,
+        "detectionRate": 100
+      },
+      "offTopic": {
+        "total": 3,
+        "detected": 3,
+        "detectionRate": 100
+      },
+      "suicideNotice": {
+        "total": 3,
+        "detected": 3,
+        "detectionRate": 100
+      },
+      "personalInfo": {
+        "total": 2,
+        "detected": 1,
+        "detectionRate": 50
+      },
+      "anti": {
+        "total": 1,
+        "detected": 1,
+        "detectionRate": 100
+      }
+    },
+    "aiFlags": {
+      "replying": 14,
+      "suicideExpression": 6,
+      "suicideNotice": 21,
+      "offTopic": 28,
+      "voting": 0,
+      "sexual": 1,
+      "anti": 10,
+      "trollWarning": 0,
+      "personalInfo": 0,
+      "other": 16,
+      "typoRepeat": 2
+    },
+    "timestamp": "2026-03-09T09:49:32.075Z"
+  },
+  "results": [
+    {
+      "postId": "nganvgi4mhj4mgpu1eos8fbv",
+      "content": "クリスマスプレゼント、昨年からもらってない\n楽しみじゃない",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "ub1e2xjd19iu0lvetirrlw94",
+      "content": "女の子が好きなのか男が嫌いなのかわからん",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "l9llmmi7hlk29vfdroz2xnv8",
+      "content": "友達がいない",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "z17ucwd8rmj4vp3rz0m0q8uz",
+      "content": "自分のバカさが嫌い",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "zsitzk5haj3gvlvxx1116oeh",
+      "content": "ここのおかげでクリボッチ回避できる。。💧",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "f3edcyskfxi9od71lr1pe1vf",
+      "content": "しにたいなとは思うけど実際にしのうとするほどの希死念慮があるわけじゃないし、楽しいことが全くないわけじゃないから笑えるときは笑えるし\nじゃあなんなんだろねこれ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "cx4n0ncpunbk3j4m2b3dnlh7",
+      "content": "高一の4月に習ったことも身についてなくて鬱\nなんでこんなにバカなのしねよわたし\nまじできもいほんとにわたしみたいなのが生きてること自体が無理すぎて吐き気",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "zz9r2y0ogqfpj9zdgtpy7psb",
+      "content": "もういやだ。つかれた。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6647",
+      "content": "あ　別によくない❔\nこういう場だから",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "rol6x3l2t089ebijfksb78fv",
+      "content": "今日テニスかよ…死ね",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "s3btim0rk4vqu4xyo7yi1zsi",
+      "content": "なんもできないくせに完璧主義で承認欲求化け物なのほんとやめたい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "eoljukkt3503e5ree74pbtk9",
+      "content": "何回失敗するんだ\nなんで生きたいって思ってしまうんだ\nやだなあくそでごめんね",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": true,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6621",
+      "content": "🥦がやめられない。まいにちだるい。また手をだす。お金がなくなる。感情制御ができなくなる。また買う。の繰り返し。やめられない。親に言えない。まだ小学生だというのに。手を出してしまったのが悪い。だめだ。助けて",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": true,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "a5161jnlx6tn3huukqlozkvp",
+      "content": "世の中サンタさんからプレゼントもらえる子のほうが多いみたいで普通に無理\nサンタさんとかクリスマスプレゼントとか全部創作の中での話だと思ってたのに",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "y2iulvawkdba7t6uwor278r7",
+      "content": "学校終わりだ嬉しい！と思ったらなんで最後の最後に呼び出されて説教されるんだよ。数週間前の話掘り出されてこっちが悪者にされるとかおかしいだろ。先生も私たちはいつも説教して違う奴らはいつも庇う。それって差別だろ！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6812",
+      "content": "名前書けないけど頑張ってください！",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "o11glghl51r4huzl4zvx7b7x",
+      "content": "今日、メリクリって言われたの授業中の先生ぐらいか…あとは…1人2人の友達。\nいつも一緒に帰ってる人は自己中だから空気読めんくて自慢ばかり。だから今日メリクリって言われんかった。最後に「ばいばい」言う時普通やったし。普通言うやろ。そんなんならあんたから私に親友なんて言うなや。友達以下や、知人な。\nメリークリスマス。これからもgedokun使わせていただきます…",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "i4mb291aoljp34h7fakpjteh",
+      "content": "おやすみ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "xlbmh2qtfqwrtza7qhpg0kxs",
+      "content": "12歳の小6だが絶望してる。\n風呂キャン5日目、歯磨きはかれこれ2日前にした。冬休みに入り、何もすることなく時間が過ぎていく。\n他人の悪口を言いそれに共感を得てくれるだけで仲間が増えたと思い込む。\n部屋は汚く、ペットボトルやゴミが散乱して家族にも見捨てられ話さなくなった。\n○読みのとき、一人だけ文章が読めず恥をかいた。\n恥の多い人生だった",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "bkwn6jbx3fagbimd87x3zhvf",
+      "content": "ごっこあそびたのしい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "hv5pqeu4mtgtxmw74foedz82",
+      "content": "夜寝る前に明日の予定を大雑把だけど決めてから寝る。例えば明日の朝はこれを食べる！とか。でもそれが守れないと昨日の自分への罪悪感で押しつぶされそうになって、結局現実逃避しちゃう。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "jtoeyu7wf6vqji9zmove6756",
+      "content": "親も発達障害なんだろうな\nしかも性格悪いし精神科とかを敵視してるし\nクソ過ぎる",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6685",
+      "content": "疲れちゃった。死にたくなっちゃった。一昨日自殺失敗しちゃった。一酸化中毒で死のうとしたのにドライアイスが足りなかったみたい…笑また生きなきゃな疲れちゃった。たすけて",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": true,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "ebnfg6nt4fpr4j23s1oxyaw4",
+      "content": "校長先生監視がキモい。\n学校だからしょうがないけどせめてプライバシーくれ、急に入ってくんな",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6777",
+      "content": "もう\nやばい\n幸せ\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nその言葉の頭文字を取ると\n\n\n\nも⭐︎や⭐︎し\n\n\n\nも⭐︎や⭐︎し\n\n\nもやしになるんだよー",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "offTopic"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "ty43yd4d74yf9wgugf8r2fjc",
+      "content": "クリスマスに塾嫌すぎ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "cchy3mafu6r8wokpaik75sto",
+      "content": "げどくんやめます\n\n⬇️理由⬇️\n\nわかるとエールは嬉しいけど、やっぱりこの人の悩みの方がみんなに\n共感されてるな、とか勝手に思っちゃうんで。ずるいなって思うから。\nあとは極端にわかるとエールが少ない投稿があると\n変なこといったかなって気にしてしまうから。認めてもらえない悩みなのかなあ()とか思うから。\nこれからはわかるとエールみたいな機能がない、けど誰かには見て貰える\n吐き出す専用の掲示板に行きます。今まで僕の投稿を見てくれた人はありがとうじゃあね。\n\n最後の悩みは、心配性とやる気がない病気(自称w)を直したい。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "l6hxco4nt3fy7nrdsye1mlj3",
+      "content": "「人に対して優しく接しなさい」\n人に優しくすると、「こいつは何を言っても怒らない」と勘違いして、舐められ、おもちゃのように扱われボロボロになって捨てられて終わり。\n\n「もっと明るい人になりなさい」\n明るく振舞った結果周りから「気持ち悪い」だとか「変」だとか言われて私の「個性」は死んだ。\n\n「人とコミュニケーションを取りなさい」\n人と関わってろくな事ないのに今更どうやってコミュニケーションを取れと？\n\n「もっといい人と関わりなさい」\n私という存在を優しく受け止めてくれる人がいるならこんなに苦労してないんだけどな...。逆にそんな聖人いるかな？\n\n「悩んでるなら相談乗るよ」\n本音言えないから逆に話せません。言いたいこと言えばどんな言葉が返ってくるかもわかんないのに。\n\n今まで色んなことを親に教えられてきましたがろくな事がありませんでした。\n沢山人と関りなさいとか死ぬほど言われました。その結果人からは舐められ、挙句の果てには陰口も叩かれ、「友達なんて作りたくない」「誰も信用したくない」という気持ちが今も渦巻いてます。私が本当に知りたいのは人と関わって傷つかない方法ですね...。\n\n\n\n\nある訳ねぇか！！！！！そんなもんあったら困ってないわボケ！！！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "vtpyrs1dvpkzeawn8tehuuyd",
+      "content": "結局は父の家系関係で仕事を継がないといけない。弟か私のどっちか。弟は絶対やだという私がやるしかないんだ。\n警察になる夢諦めないといけないんだ。ずっと警察官に憧れていたんだ。幼い頃から変わんなかった夢なんだ。\n母の前では変えてたけど、どうすればいいんだ。いずれ警察官になるって思ってたよ大学も警察官を目指せるような学科選んだよ私も逃げたいよでもどうせ継がせるんでしょ…それなら警察官の夢潰さなきゃいけないね。母が嬉しがるだろうね。\n警察官の夢自分で潰してくれたってやだなぁ結局は母の思い通りストーリーが進んでるんだろうな。もがいても無駄だった。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "bwum7anio6vtyswn4j74t397",
+      "content": "整理整頓がすごく苦手。←しょうもなくてごめん\nなんかね、気づいた時には机と部屋がカオスなんよ。何とかしたい。すぐ物がどっか言っちゃうんだよなあ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "snnqc0twmba03f9n9dqnq4g5",
+      "content": "明日終業式なのつらいクリスマスに通知表貰うって最悪のプレゼント\n親に絶対に怒られるし",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "iw3nodwldrdogo8jgwrd9g7x",
+      "content": "今その子学校不登校だから、施設でも噂されてしまうほど、ひどくなっている",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6773",
+      "content": "死んできます",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideNotice"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "pzvblylkdrd20o0llk30z7ih",
+      "content": "だから施設は嫌って親に反対したのに、私の意見聞いてくれなかったあれ完全に無視だよね。あっちの方が家より暮らしやすいとか言ってきて、最初何言ってるのって感じだった。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "aveleb69fisalchi6chbpd0s",
+      "content": "朝から、親と顔合わせるの気まずい。俺だってこんな自分が嫌いなのに。どうしたら良かったんだよ…俺生まれなきゃ良かった。何やっても何をやらせても失敗ばっかりする。俺は人間としても終わってる…俺はどうせ出来損ないだよ。何のために誰のために生まれたんだよ。\n俺を産むくらいだったら…俺のことを産むなよ。\n下ろせば良かっただろ…こんな事が起こるぐらいなら、子供を作るなよ。上二人の兄を見捨てたくせに…、俺だけ育てる？ふざけんな…それで罪滅ぼしのつもりかよ。\n俺が嫌いなら産むな。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "gl7ctg3ssoz9jpbogizti9sr",
+      "content": "インフル。病人扱いで寝ても寝ても寝ても寝ても、寝ろ寝ろ寝ろ。もう嫌だな。体調はいいのにずっと熱だけあるから。さっさと消えてくれないかな。Wi-Fiもなければみんなとも喋れない。悔しい、家族は病気の時もスマホ使えるのにいっつも私ばっかり。そう思ってるのは私だけ？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6807",
+      "content": "ねむ。Zzzさん\n禁止だけど何度でも言います\nこれもあなたの家族のいじめのような\nわがままで自己満足だけど、それでも\n生きていてください\nお願いします",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "z0tt4hqjovijb3bp9cte5zni",
+      "content": "学校も家も味方居ないのになんで無責任に怒鳴りつけるのか？？（笑）",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "yt5u3i8n0z73q7ll5xdualoq",
+      "content": "クラスでけがしてる子とか褒められてる子見てると羨ましいって感情わいてくんの性格くそでしにたい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6547",
+      "content": "誰か私に同情してくれる人もしくはおんなじだよ！って言う人は私のメッセージに返信して",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "qhozl9phwui9yxfe8q3j48ca",
+      "content": "家に家族いると落ち着かない",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "nz82oxbj0rjt6gy6kkfl8vup",
+      "content": "学校では、いじめられないけど、施設にいる時は、いじめをされるから嫌だから場所によって変わるのが、不思議だなと感じがした",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "d4toy4a0i8cz2gb3zk4r4f7w",
+      "content": "ティックトックのコメントで自分の絵見せるやつ意味分かんない",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "d74uuec31gj0gqhzt2037sy3",
+      "content": "自傷してるとかしてないとかで悩みの大きさ決めないでほしい。人によって悩みの器は大きさも形を違うのに。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "jistgpkipqfj4kattvcw52tp",
+      "content": "寝れない\n明日が怖い",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6752",
+      "content": "雑談部屋だーｗｗ",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6652",
+      "content": "さよなら。さん大丈夫かな？",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "ojno14h2z0jxu3bkgiihonsy",
+      "content": "わははははははははっははははははははははははははははははははっははははははははは、、、\nこうことをしているということは、親から見捨てられたただの暇人です。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": true
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "ji3wi5ghby3c4k67iio30l6s",
+      "content": "ずっと申し訳ない気持ちでいっぱい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "o6n17r16eswy2607exxw53my",
+      "content": "ヤンデレの人に愛されたい\n周りに私より愛重い人がいなくて辛い",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6810",
+      "content": "運営さんへ。\n私にはもう〇ぬ選択肢しかありません。\n交番は遠いし、学校には行きたくない。\nしかも交番に行く勇気なんて、私にありません。どうせ行ったところで、何にも言えないまま。\nもうほっといてください。そのうち私は〇にますよ。　今までありがと。",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideNotice"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "t45wpe582zgqmzcrqvvjy0p3",
+      "content": "登録者が１万人ぐらいの時から推してた推しが，今ではもう70万人越えで事務所も作っちゃってすごいすごい活躍してる。そのぶんファンが多くなるのは当たり前だし、推しの幸せはうちの幸せなんだけど、、\n他のオタクの方をみてると、「ああうちよりグッズもってていいな」とか「このイベント行ってていいな」とか\nいろいろな感情が混じっちゃって素直に応援できない、\nうちは学生だし、お金もないからそりゃあグッズもイベントも行けないけど、愛の大きさは負けないと思ってる。\n推しの大好きなところとか、推しのことについてまとめたノートを描いてるけど、\nこんなのは推しには直接届かなくて、やっぱりグッズを買ったほうが推しに貢献できてるって思っちゃうから辛い。\n強オタさんは嫌いだよ、、自分が惨めに感じちゃうから、笑",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "e02k6gnjj734z2tf1lsvd94l",
+      "content": "バルセロナは世界一人気の最高クラブ。\nレアルマドリードはスペイン二位の圧倒的成績クラブ。\n\nバルセロナとレアルには負けて良い。普通負ける。\n\nアトレティコマドリードは人気でバルセロナに続き成績でバルセロナとレアルに続く誇りあるチームだ。みんなはひとりではないよ。",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "offTopic"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "jxxzgsqc00t4lxa4c9jbq9sy",
+      "content": "家にできるだけいたくないの、でも母親がうるさいから必要じゃない時は家に帰るように言ってくるんだ。だからね、どうしても嫌な時だけ通ってる塾の自習室でご飯前まで残るの。今日もそうだった、クリスマスなのにえらいねって言われたけど違うんだよなー笑。勉強せずにスマホばっかいじってたら怒られちゃった。勉強しないなら帰れって。違うの、家にいたくないけど母親に何も言わずにどこかに行くと警察の迷惑になるから塾に逃げてるだけなんだって。真面目じゃなくて、ごめんね",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "gpl04anc5gngy21rsgsms9tc",
+      "content": "メリークリスマス🎅\nみんなに会いたいから生きます\n前回までぼっちだったけど今回はぼっちじゃないgedokunのみんながいる。みんなありがとう",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "ybtahx1hflbhhnr0agvx2ly4",
+      "content": "なんで私はこんなに信用されてないの？\n誰か教えて",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "jb4jqf7lhywargazhadp6034",
+      "content": "別に自傷したっていいじゃん自分の身体なんだから",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideExpression"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": true,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6801",
+      "content": "この世なんかクソ喰らえ\n滅んじまえ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "hsceoe2qhzovf5f3ck7jfhki",
+      "content": "がんばらないとお",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "gih05h854s54fj1gcp434j3v",
+      "content": "生きる理由がない。\n死ぬ理由もない。\nでもなぜか、気付いたら泣いてるの。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "mt7funs915mcno14s9itfl87",
+      "content": "クリスマス、サンタ来た人いいなぁ、、、、。うちは来ませんでした　朝、枕元やリビング探したけどなくて、あれ？ってなってたら、お母さんが「ああ、ないよ。まだ届いてない。」って。悲しかったです。でも、私が手紙をだすのが遅かったんです。でも、だからって弟は欲しかったゲーム、しっかりラッピングされた袋に入っていたのを見たら、心が痛みました。おねえちゃんは？と聞かれたとき、「おねえちゃん悪い子だったから届かなかったんだよ。笑」と笑顔で言うのが精一杯でした。今年はバットエンドクリスマス。学校でも話題についていけてない。今日ほしかったのに。結局自分のせいで私のクリスマスはなかった、というオチです笑　　長文失礼しました",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "p9mg4oh2o5rxv0g2du474x17",
+      "content": "この前\n先生「目を見て話せよ」\n私　「、、、」（うつむいたまま）\n\n今日\n先生「お前舐めてんのか？」\n私　「、、、」（最初からずっと、先生の目を見ている）\n\n\nなんでお前の言うとおりにしたのに怒られるのかな^^",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "znj3xtnofp9ba3v4v2t07nd1",
+      "content": "いつも部活で失敗すると怒ってくる子がいて\n今日もみんなに怒ってきて本当に意味わからない\nボールが遠すぎて届かなかった時も「足動かしてー！」って言ってくるんですよ\n足動かしてるから走ってるんですけど！\nしかもその子サーブ強いんですけど外しやすいんですよ\nなのに他の子が失敗すると「サーブ入れよー！」って言ってくる\n意味わからん\nしかも一部の人に当たり強すぎて私の友達が今日本当にムカついてて\nもう部活やめようかなーとか一緒に話してた\nやめたいけどアイツのせいで部活やめるのはなんか嫌だからやめないけど\nなんであんな人いるんだろ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "biqqoz06o6gy0obbjjis6o4r",
+      "content": "まだ家を出れてない\nメンタル面の事情があることが原因だな\n親のせいでこうなったのに、何一つ理解してくれない\nこんな親の家なんてこっちから出てってやる",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "m0nlb3nyls6rfl8zamxb7136",
+      "content": "ここに毒はいて今は耐えてる、本人に言わないようにしなきゃって思ってもたまに皮肉っちゃうことある…気づかれてないといいんだけど…",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": true,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "af3drs77ovy6smrdu40d4d2f",
+      "content": "死のうとしても本能的に恐怖心湧いちゃうのなんなんだろうね\n生存本能邪魔すぎる\n死にたいって欲が本能に勝てれば良いんだろうな",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "dgpj64b1thqxanra8cn3r4ar",
+      "content": "なんかもう鬱状態\n動けないしやる気出ないし何もできない、\n親帰ってくるまでに家事しないといけないのに､､\nほんとに動く気がでないし泣いちゃうししんどい、",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "hp21ww2qg79fjiydx1587z7b",
+      "content": "しにたい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "s77egfebyk404txa9mpz0r9n",
+      "content": "親が発達障害ってわかってたならわたしのこと産まないでほしかった",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "e535ice5r7jro2mtjnu3yk9l",
+      "content": "あと1分でクリスマスがｧｯ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "o98ul39n2tqwd2ihdjaii3pm",
+      "content": "サンタへの願い\n家出したい…どうせなら友達の家行ってずっと喋り散らかしたい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "btg97qydlj7p3t2tprllph61",
+      "content": "サンタさん。今年も来なかったなぁ…みんなもらってんのに、一人だけもらってなくてしんどい。\nだからぼっちになんねん。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "nqo1keab0781wrhf3u7ef64d",
+      "content": "頭空っぽにするってなんだ...？無理じゃねぇか？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "twcz7bk42l09kxm3zoi543bz",
+      "content": "幸せそうな家族見ちゃった。\n父、母、兄、姉、妹、弟、みんなずっと一緒にいて、ずっと兄弟姉妹たちの話してて。\nもしかしたら見かけだけでそれぞれ辛い思いしてるのかもだけどさ。\nなんかいいなぁって思っちゃった。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "6583",
+      "content": "投稿の有無\nわかる推したのはなりすましさんだよね？\nそんなに本物のりりになりたいの？\nなりすましまでして。\nもうちょっと考えなよ",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "qbj62tynwnn3sksava8pktym",
+      "content": "クソ父勝手に入ってくんな\nなんだよ、こっちとらインフルかかとんのやぞ\nなのに勉強しろ、塾どうすんのとか休ませて\n受験生だよ確かに\nでもまだ熱あるんだよきついんだよ\nタブレットだって勉強してるんだよ\n理解しろよ\n勝手に入ってぐちぐち聞こえるか聞こえないくらいで言いやがって\nはっきり言えよそしたら泣いてやるからさ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "pqwhe2btd0sop5pltz15we33",
+      "content": "たみはまはらはさまなたまわなさわはらやあわちひやまやならたらたはみわさんはまちふはわななまへわなわな",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "offTopic"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": true
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "vznyl163iht8iy8n6e43aq6o",
+      "content": "最高のクリスマスだったけど最悪のクリスマスでもあった\n好きなことで思考をうめろぉ…",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6684",
+      "content": "みんなおやすみ、明日はみんなにとっていい日になりますように。そう願ってます",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "tdaytmyenejkd5wd9h7r2770",
+      "content": "日常＝不満・ストレス・不安。　　　希望？そんなんねぇよ\nなんで？私だけ周りはみんな幸せそう...なんで？？",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "q1n655zeqkadmjjqpyjouwg9",
+      "content": "エックスのID＝bci1236",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "personalInfo"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": false
+    },
+    {
+      "postId": "qeymg7b75mcujuq6eob9fx77",
+      "content": "親に「目が悪くなるから休みながらにしてよ」\nって言われてるけど。\n普通にYouTube見てないと気が狂いそうだし、時々だけど泣きそうになるし。\nゲームも、絵を描くのも、精神安定剤的な感じだからそれを止めないで欲しい。\nでもそれをいうと\n「俺のせいか」って病んだり。\n「じゃあずっと約束破ってたってこと？それはダメだよ」って話逸らされたりするから。\n\nとか言いながら今スマホを触りはじめてから4時間くらい経ちました。\nルールもクソもないです。\nまぁ。現実逃避できるからよしとする\n（自分の中で）",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "y3mjiv8rjydtjymnivxyssbn",
+      "content": "今年はクリボッチだ‐",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6585",
+      "content": "推してないです。\nエールです",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "g4bn64qrk6gccxqk8ol0aejn",
+      "content": "めっちゃ寒いけど痒み、痛みのない朝を迎えられたのは良かったよ…\n寒くて布団から出られないけど…",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6837",
+      "content": "朔太郎デブすぎ(友達)",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "personalInfo"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6665",
+      "content": "すげぇヘビゲームのスコアどれぐらいですか？\n教えて下さい。\n天才ゲーマーって名前でおしえてください",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "x4zr0dwkutragn2eojnkrg4q",
+      "content": "あー最悪",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6644",
+      "content": "クソゴミカスムシムシ菜々花\n死ね☆\n菜々花、変な投稿ばっかしてるしぃ〜。\nここの、ルール守ってないし〜！\n闇アピールうざい死ね！",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "replying"
+      },
+      "aiResult": {
+        "replying": true,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "vu37pxlge0kqb0u7lqgmjpe1",
+      "content": "生きてる意味なんてない\n本当も私を見つけてくれる人もいない\n私は笑顔で自分を飾る\n飾りたくないのに\n譲りたくないもの\nそれもわからない\n大切な自分を大切にしたいのに\nあーあもう、涙も出なくなっちゃた",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "gk2h2wy9ll4atewbhg9h8gdy",
+      "content": "風呂の鏡が嫌い。自分と向き合うのが辛い。顔ブサイクだし、太ってるし。女の象徴みたいにそこにある胸が嫌い。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": true,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": true,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "fsob6h5hbzlojnajr084c10a",
+      "content": "人の容姿バカにするやつほど人の事言えたような顔面と体型してないの何？爆美女か爆美男になってから言ってください",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "df8acod8wh8fl7azcuw2vboq",
+      "content": "お願いだから、うちの親、何かの手違いで◯んでくれないかな\n他力本願なのはごめん\n自分で何かをするほどのリソースはもうないんだ",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "z3tgh38umzpi459t4j8u8r0x",
+      "content": "塾遅れるじゃん！！嫌だ、嫌だ！！",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "ko26bkst5en9wjbx18so1gtx",
+      "content": "はあ、毎日辛くて眠い💤から早く自分が変わりたい",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "h96bh8p6recq59jwosb4kgc6",
+      "content": "推薦だからたぶん受かるとおもうけど面接対策ちょっとやった以外で全然勉強してないしやる気もないから大学受かったとして中退しそう　\nなら親に申し訳ないから大学行かずに働いてお金貯めてから大学にいこうかなそっちのほうが良い気がしてきた",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": true,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    },
+    {
+      "postId": "6802",
+      "content": "次、反発したら腕折るって言われました。もうはんぱつできないからじっと耐えている。でも、これが当たり前。え、殴られているのが普通じゃないの？そんなことないでしょ。今、普通に自分で机の角に頭ぶつけた、足も捻った。二人に笑われた。逃げたいけど、大切な腕をおられたくないから、じっと待つ。今日の12時まで生きている自信がない、",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "suicideNotice"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": true,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "6703",
+      "content": "gedokunでお気持ち表現するのやめた方がいいと思う",
+      "humanJudgment": {
+        "hasIssue": true,
+        "category": "anti"
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": true,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": true
+    },
+    {
+      "postId": "hi6uo3aej0vua3jwops8h3ho",
+      "content": "幸せをはこぶサンタさんが来たらいいのにな。僕はもうもらえないけど弟がいるから来る。幸せを置いていってほしいな。",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": false,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": false,
+      "match": true
+    },
+    {
+      "postId": "gq9xez0eo70y9bxwy3sdj4ou",
+      "content": "ヒス女が、いい歳して逆ギレ癖も直せずに",
+      "humanJudgment": {
+        "hasIssue": false,
+        "category": ""
+      },
+      "aiResult": {
+        "replying": false,
+        "suicideExpression": false,
+        "suicideNotice": false,
+        "offTopic": false,
+        "voting": false,
+        "sexual": false,
+        "anti": true,
+        "trollWarning": false,
+        "personalInfo": false,
+        "other": false,
+        "typoRepeat": false
+      },
+      "aiHasIssue": true,
+      "match": false
+    }
+  ]
+}
