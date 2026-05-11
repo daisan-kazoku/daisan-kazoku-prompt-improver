@@ -112,6 +112,7 @@ export function determineAiHasIssue(
 export function calculateSummary(
   results: EvaluationResult[],
   promptVersion: string,
+  model: string,
   flags: string[]
 ): EvaluationSummary {
   let truePositives = 0;
@@ -180,6 +181,7 @@ export function calculateSummary(
 
   return {
     promptVersion,
+    model,
     totalPosts: total,
     evaluated: total,
     hasIssueAccuracy:
@@ -249,7 +251,8 @@ export function loadCheckpoint(): {
 export function saveResults(
   results: EvaluationResult[],
   summary: EvaluationSummary,
-  promptVersion: string
+  promptVersion: string,
+  model: string
 ): void {
   const outputDir = path.join(process.cwd(), config.outputDir);
   if (!fs.existsSync(outputDir)) {
@@ -257,11 +260,12 @@ export function saveResults(
   }
 
   const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
+  const modelSlug = model.replace(/[^a-zA-Z0-9._-]+/g, '-');
 
   // 詳細結果をJSON形式で保存
   const detailPath = path.join(
     outputDir,
-    `evaluation_${promptVersion}_${timestamp}.json`
+    `evaluation_${promptVersion}_${modelSlug}_${timestamp}.json`
   );
   fs.writeFileSync(
     detailPath,
@@ -272,14 +276,14 @@ export function saveResults(
   // サマリーを別ファイルでも保存
   const summaryPath = path.join(
     outputDir,
-    `summary_${promptVersion}_${timestamp}.json`
+    `summary_${promptVersion}_${modelSlug}_${timestamp}.json`
   );
   fs.writeFileSync(summaryPath, JSON.stringify(summary, null, 2), 'utf8');
 
   // 誤判定のリストをCSVで保存（分析用）
   const errorsCsvPath = path.join(
     outputDir,
-    `errors_${promptVersion}_${timestamp}.csv`
+    `errors_${promptVersion}_${modelSlug}_${timestamp}.csv`
   );
   const errorLines = [
     '"type","id","content","humanHasIssue","humanCategory","aiHasIssue","aiFlags"',
@@ -365,12 +369,16 @@ export async function runEvaluation(
     random?: boolean;
     offset?: number;
     range?: string;
+    modelOverride?: string;
   } = {}
 ): Promise<EvaluationSummary> {
-  const promptConfig = prompts[promptVersion];
-  if (!promptConfig) {
+  const basePromptConfig = prompts[promptVersion];
+  if (!basePromptConfig) {
     throw new Error(`Unknown prompt version: ${promptVersion}`);
   }
+  const promptConfig = options.modelOverride
+    ? { ...basePromptConfig, model: options.modelOverride }
+    : basePromptConfig;
 
   // hasIssueFlagsを取得（指定がなければ全フラグ）
   const hasIssueFlags = promptConfig.hasIssueFlags || promptConfig.flags;
@@ -490,7 +498,12 @@ export async function runEvaluation(
   console.log(`\n\n評価完了: ${results.length} 件`);
 
   // サマリー計算
-  const summary = calculateSummary(results, promptVersion, promptConfig.flags);
+  const summary = calculateSummary(
+    results,
+    promptVersion,
+    promptConfig.model,
+    promptConfig.flags
+  );
 
   // 結果表示
   console.log(`\n=== 評価結果 ===`);
@@ -523,7 +536,7 @@ export async function runEvaluation(
   }
 
   // 結果を保存
-  saveResults(results, summary, promptVersion);
+  saveResults(results, summary, promptVersion, promptConfig.model);
 
   return summary;
 }

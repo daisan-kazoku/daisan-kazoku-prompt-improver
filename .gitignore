@@ -38,3 +38,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# evaluation checkpoint (auto-generated, for resuming interrupted runs)
+docs/evaluation/results/checkpoint.json

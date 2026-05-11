@@ -54,6 +54,7 @@ export type EvaluationResult = {
 
 export type EvaluationSummary = {
   promptVersion: string;
+  model: string;
   totalPosts: number;
   evaluated: number;
   // hasIssue の比較
