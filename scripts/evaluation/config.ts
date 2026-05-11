@@ -2,10 +2,10 @@
 
 export const config = {
   // OpenAI API呼び出しの間隔（ミリ秒）- レート制限対策
-  apiDelayMs: 50,
+  apiDelayMs: 1000,
 
   // 並列実行数
-  concurrency: 10,
+  concurrency: 3,
 
   // デフォルトの評価件数（rate limit対策）
   defaultLimit: 100,

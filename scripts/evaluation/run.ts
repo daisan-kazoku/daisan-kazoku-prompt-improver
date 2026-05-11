@@ -18,6 +18,9 @@
  *   # プロンプトバージョンを指定
  *   pnpm tsx scripts/evaluation/run.ts --version v4 --random
  *
+ *   # モデルだけ上書きして比較
+ *   pnpm tsx scripts/evaluation/run.ts --version v10 --all --model gpt-5.4-nano
+ *
  *   # 全件評価
  *   pnpm tsx scripts/evaluation/run.ts --all
  *
@@ -38,6 +41,7 @@ async function main() {
   const args = process.argv.slice(2);
   const options: {
     version: string;
+    model?: string;
     limit?: number;
     all: boolean;
     resume: boolean;
@@ -57,6 +61,8 @@ async function main() {
     const arg = args[i];
     if (arg === '--version' || arg === '-v') {
       options.version = args[++i];
+    } else if (arg === '--model' || arg === '-m') {
+      options.model = args[++i];
     } else if (arg === '--limit' || arg === '-l') {
       options.limit = parseInt(args[++i], 10);
     } else if (arg === '--all' || arg === '-a') {
@@ -83,6 +89,7 @@ async function main() {
 
 オプション:
   --version, -v <version>  プロンプトバージョン (デフォルト: ${DEFAULT_PROMPT_VERSION})
+  --model, -m <model>      モデル名を上書き（例: gpt-5.4-nano）
   --limit, -l <number>     評価する投稿数を指定 (デフォルト: ${config.defaultLimit})
   --all, -a                全件評価（rate limit注意）
   --resume, -r             中断した評価を再開
@@ -106,6 +113,10 @@ async function main() {
 
   # ランダムに50件を選択
   pnpm tsx scripts/evaluation/run.ts --random --limit 50
+
+  # v10のプロンプトでモデルだけ比較
+  pnpm tsx scripts/evaluation/run.ts --version v10 --all --model gpt-4o-mini
+  pnpm tsx scripts/evaluation/run.ts --version v10 --all --model gpt-5.4-nano
 
 利用可能なプロンプトバージョン:
 ${Object.keys(prompts)
@@ -153,6 +164,7 @@ ${Object.keys(prompts)
       random: options.random,
       offset: options.offset,
       range: options.range,
+      modelOverride: options.model,
     });
   } catch (error) {
     console.error('評価中にエラーが発生しました:', error);

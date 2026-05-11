@@ -1,0 +1,89 @@
+{
+  "promptVersion": "v9",
+  "totalPosts": 1176,
+  "evaluated": 1176,
+  "hasIssueAccuracy": 82.1,
+  "truePositives": 156,
+  "trueNegatives": 809,
+  "falsePositives": 162,
+  "falseNegatives": 49,
+  "precision": 49.1,
+  "recall": 76.1,
+  "f1Score": 59.7,
+  "categoryBreakdown": {
+    "suicideExpression": {
+      "total": 24,
+      "detected": 20,
+      "detectionRate": 83.3
+    },
+    "replying": {
+      "total": 84,
+      "detected": 61,
+      "detectionRate": 72.6
+    },
+    "none": {
+      "total": 971,
+      "detected": 162,
+      "detectionRate": 16.7
+    },
+    "trollWarning": {
+      "total": 7,
+      "detected": 6,
+      "detectionRate": 85.7
+    },
+    "voting": {
+      "total": 16,
+      "detected": 15,
+      "detectionRate": 93.8
+    },
+    "suicideNotice": {
+      "total": 21,
+      "detected": 12,
+      "detectionRate": 57.1
+    },
+    "offTopic": {
+      "total": 24,
+      "detected": 20,
+      "detectionRate": 83.3
+    },
+    "sexual": {
+      "total": 9,
+      "detected": 9,
+      "detectionRate": 100
+    },
+    "anti": {
+      "total": 8,
+      "detected": 6,
+      "detectionRate": 75
+    },
+    "personalInfo": {
+      "total": 7,
+      "detected": 5,
+      "detectionRate": 71.4
+    },
+    "typoRepeat": {
+      "total": 2,
+      "detected": 1,
+      "detectionRate": 50
+    },
+    "other": {
+      "total": 3,
+      "detected": 1,
+      "detectionRate": 33.3
+    }
+  },
+  "aiFlags": {
+    "replying": 36,
+    "suicideExpression": 47,
+    "suicideNotice": 18,
+    "offTopic": 125,
+    "voting": 20,
+    "sexual": 12,
+    "anti": 31,
+    "trollWarning": 10,
+    "personalInfo": 14,
+    "other": 2,
+    "typoRepeat": 19
+  },
+  "timestamp": "2026-04-18T12:11:59.216Z"
+}
